@@ -12,6 +12,8 @@ You review the lineup and submit it yourself.
 | **Google Chrome** | `sorare-lineup-importer-<version>.zip` | [Installation-Guide-Chrome.pdf](guides/Installation-Guide-Chrome.pdf) | the icon shows **NEW**, three clicks to update |
 | **Mozilla Firefox** (140+) | `sorare-lineup-importer-<version>.xpi` | [Installation-Guide-Firefox.pdf](guides/Installation-Guide-Firefox.pdf) | automatic |
 
+What changed in each version: [CHANGELOG.md](CHANGELOG.md).
+
 ## Chrome
 
 ### Install
